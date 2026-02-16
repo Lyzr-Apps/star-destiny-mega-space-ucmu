@@ -1,0 +1,16 @@
+{
+  "agent_name": "Destiny Advisor Agent",
+  "agent_id": "699319a225f124ed75877461",
+  "description": "Engages in follow-up conversational chat providing relationship advice, deeper trait analysis, and tips referencing the current prediction context in a mystical futuristic tone.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "advice": "string",
+    "tip": "string"
+  },
+  "example_response": {
+    "advice": "The relationship advice or analysis response",
+    "tip": "A specific actionable tip related to the question"
+  }
+}

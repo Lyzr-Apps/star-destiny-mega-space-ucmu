@@ -1,0 +1,14 @@
+{
+  "agent_name": "Destiny Prediction Agent Test D",
+  "agent_id": "699319ccab1a9a8199c911e7",
+  "description": "Test",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "r": "string"
+  },
+  "example_response": {
+    "r": "sample string"
+  }
+}

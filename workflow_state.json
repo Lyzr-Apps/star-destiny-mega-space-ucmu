@@ -1,0 +1,34 @@
+{
+  "agents": {
+    "destiny_prediction_agent": {
+      "agent_id": "699319ccab1a9a8199c911e7",
+      "name": "Destiny Prediction Agent",
+      "type": "independent",
+      "model": "claude-sonnet-4-5",
+      "provider": "Anthropic",
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "destiny_card_agent": {
+      "agent_id": "699319a2b4b230a39d67e1ab",
+      "name": "Destiny Card Agent",
+      "type": "independent",
+      "model": "gemini-2.0-flash",
+      "provider": "Google",
+      "has_image_output": true,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    "destiny_advisor_agent": {
+      "agent_id": "699319a225f124ed75877461",
+      "name": "Destiny Advisor Agent",
+      "type": "independent",
+      "model": "gpt-4o",
+      "provider": "OpenAI",
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    }
+  }
+}

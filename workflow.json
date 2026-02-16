@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Names Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "prediction_agent",
+      "type": "Agent",
+      "label": "Destiny Prediction Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "card_agent",
+      "type": "Agent",
+      "label": "Destiny Card Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "advisor_agent",
+      "type": "Agent",
+      "label": "Destiny Advisor Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "prediction_agent"
+    },
+    {
+      "source": "prediction_agent",
+      "target": "card_agent"
+    },
+    {
+      "source": "card_agent",
+      "target": "advisor_agent"
+    }
+  ]
+}

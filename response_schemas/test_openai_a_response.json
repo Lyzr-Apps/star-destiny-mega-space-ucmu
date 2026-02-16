@@ -1,0 +1,14 @@
+{
+  "agent_name": "Test OpenAI A",
+  "agent_id": "69931970b4b230a39d67e1a6",
+  "description": "Test",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "r": "string"
+  },
+  "example_response": {
+    "r": "sample string"
+  }
+}

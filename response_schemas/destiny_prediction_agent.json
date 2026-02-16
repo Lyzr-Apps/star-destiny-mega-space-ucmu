@@ -1,0 +1,33 @@
+{
+  "agent_name": "Destiny Prediction Agent",
+  "agent_key": "destiny_prediction_agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "compatibility_score": "number (0-100)",
+    "emotional_bond": {
+      "level": "string (Low/Medium/High/Intense)",
+      "description": "string"
+    },
+    "boys_nature": {
+      "trustworthiness": "string",
+      "emotional_support": "string",
+      "intentions": "string"
+    },
+    "future_prediction": "string",
+    "challenges": "array of strings",
+    "emotional_investment": {
+      "his_investment": "string",
+      "her_investment": "string"
+    },
+    "timeline": [
+      {
+        "stage": "string",
+        "description": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "sample_access": "result.response.result.compatibility_score, result.response.result.emotional_bond.level, etc."
+}

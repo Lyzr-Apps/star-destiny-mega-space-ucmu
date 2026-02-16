@@ -1,0 +1,24 @@
+{
+  "agent_name": "Destiny Card Agent",
+  "agent_id": "699319a2b4b230a39d67e1ab",
+  "description": "Generates a visually striking shareable image card summarizing a destiny reading in a futuristic mystical style.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "card_description": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "card_description": "Description of the generated card",
+    "message": "A mystical message included on the card"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

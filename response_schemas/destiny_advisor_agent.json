@@ -1,0 +1,12 @@
+{
+  "agent_name": "Destiny Advisor Agent",
+  "agent_key": "destiny_advisor_agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "advice": "string",
+    "tip": "string"
+  },
+  "sample_access": "result.response.result.advice, result.response.result.tip"
+}

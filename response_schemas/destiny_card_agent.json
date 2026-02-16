@@ -1,0 +1,13 @@
+{
+  "agent_name": "Destiny Card Agent",
+  "agent_key": "destiny_card_agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "card_description": "string",
+    "message": "string"
+  },
+  "sample_access": "result.module_outputs?.artifact_files for images, result.response.result.card_description for text",
+  "notes": "This agent returns images via module_outputs at the TOP LEVEL (result.module_outputs, NOT result.response.module_outputs)"
+}
